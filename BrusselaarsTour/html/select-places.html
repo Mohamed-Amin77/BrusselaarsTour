@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Find Places</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.1.0/remixicon.min.css">
+</head>
+<body>
+  <div data-barba="wrapper" class="container container-plus">
+    <main data-barba="container" data-barba-namespace="select-places">
+    <div class="form-box result-left">
+      <h2>PLACES</h2>
+      <p>Click on the ones you want to select</p>
+
+      <div id="controls">
+        <input id="search" type="text" placeholder="Search by name…" aria-label="Search places by name" /> <i class="ri-search-line"></i>
+        <select id="commune" aria-label="Filter by commune">
+          <option value="">All communes</option>
+        </select>
+
+      <a id="sortAsc"  href="#" class="button sort-btn" aria-label="Sort A–Z">
+      <i class="ri-sort-alphabet-asc"></i>
+      </a>
+      <a id="sortDesc" href="#" class="button sort-btn" aria-label="Sort Z–A">
+      <i class="ri-sort-alphabet-desc"></i>
+      </a>
+      </div>
+
+      <ul id="results" class="places-list"></ul>
+      <div class="results-footer">
+        <p id="status">Loading…</p>
+        <button id="loadMore" class="button"><i class="ri-loop-right-line"></i> Load more</button>
+      </div>
+    </div>
+
+      <div class="form-box result-right">
+        <h2>MY LIST</h2>
+        <ul id="selectedList"></ul>
+        <div class="home__buttons" style="margin-top:16px">
+          <div class="left">
+            <a href="choose-categories.html" class="button"><i class="ri-skip-left-line"></i> Back</a>
+          </div>
+            <div class="right">
+            <a id="saveListLink" class="button disabled"> <!-- CHECK CA APRES  -->
+              <i class="ri-save-3-line"></i> Save list
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/@barba/core"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/select-places.js"></script>
+  <script src="../js/barba.js"></script>
+</body>
+</html>

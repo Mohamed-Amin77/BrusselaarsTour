@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Brussels Tour</title>
+
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.1.0/remixicon.min.css">
+</head>
+<body>
+      <div class="container">
+      <div id="tour-shell">
+        <h1>YOUR TOUR</h1> 
+
+        <div id="map" style="position: relative; overflow: hidden;"></div>
+        <div class="tour-actions">
+            <a href="select-places.html" class="button">
+              <i class="ri-skip-left-line"></i> Back to selection
+            </a>
+          <a id="routeFromLocationBtn" class="button"><i class="ri-navigation-line"></i> Route from my location</a>
+          <a id="openRouteLinkBtn" class="button"><i class="ri-play-line"></i> Start tour</a>          
+          <a id="printTour" class="button"><i class="ri-printer-line"></i>Save PDF</a> 
+        </div> 
+        </div>
+      </div>
+      </div>
+  <script src="../js/tour.js"></script>
+  <script src="../js/barba.js"></script>
+
+
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC8A10qXt28THnM2jqELbY9GRZXGbTSL9c"></script>
+</body>
+</html>
