@@ -26,7 +26,7 @@ De selectie wordt tijdelijk bewaard in **sessionStorage** (browser), zodat je vl
 ### Projectstructuur
 
 ```plaintext
-FashionHub Studio/
+BrusselaarsTour/
 ├── assets.img/                 
 ├── css/
 │   └── style.css              
@@ -71,5 +71,6 @@ FashionHub Studio/
   - Kaartweergave, markers, Directions (route met waypoints).
 
 ---
-
+## Auteur
+Project ingediend door Mohamed-Amin Khaouch, student Programmeren (EhB).
 
